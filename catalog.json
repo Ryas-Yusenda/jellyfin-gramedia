@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "47d7160d-8981-46ae-a322-e090f01fcedd",
+    "name": "Gramedia",
+    "description": "Unofficial Gramedia book metadata and cover provider for Jellyfin.",
+    "overview": "Book metadata and cover images from Gramedia.",
+    "owner": "Ryas-Yusenda",
+    "category": "Books",
+    "versions": [
+      {
+        "version": "1.1.0.0",
+        "changelog": "Gramedia plugin release 1.1.0.0",
+        "targetAbi": "12.2.0.0",
+        "sourceUrl": "https://github.com/Ryas-Yusenda/jellyfin-gramedia/releases/download/v1.1.0.0/Jellyfin.Plugin.Gramedia_1.1.0.0.zip",
+        "checksum": "6d2c6b037d3d2149455d60f3d1edf4cc",
+        "timestamp": "2026-12-26T15:22:45Z"
+      }
+    ]
+  }
+]
