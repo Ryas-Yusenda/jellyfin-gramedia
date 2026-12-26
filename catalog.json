@@ -8,12 +8,12 @@
     "category": "Books",
     "versions": [
       {
-        "version": "1.1.0.0",
-        "changelog": "Gramedia plugin release 1.1.0.0",
+        "version": "1.0.0.0",
+        "changelog": "Gramedia plugin release 1.0.0.0",
         "targetAbi": "12.2.0.0",
-        "sourceUrl": "https://github.com/Ryas-Yusenda/jellyfin-gramedia/releases/download/v1.1.0.0/Jellyfin.Plugin.Gramedia_1.1.0.0.zip",
-        "checksum": "6d2c6b037d3d2149455d60f3d1edf4cc",
-        "timestamp": "2026-12-26T15:22:45Z"
+        "sourceUrl": "https://github.com/Ryas-Yusenda/jellyfin-gramedia/releases/download/v1.0.0.0/Jellyfin.Plugin.Gramedia_1.0.0.0.zip",
+        "checksum": "488e02ea432a62e6676581432327aee6",
+        "timestamp": "2026-12-26T16:13:23Z"
       }
     ]
   }
